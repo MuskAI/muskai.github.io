@@ -35,6 +35,9 @@
 - title: Selected Publications
   type: time_table
   contents:
+    - title: '<a href="https://arxiv.org/abs/2611.04529">Learning to Falsify: Hierarchical Multiple Instance Learning for High Resolution AI-Generated Image Detection</a>'
+      institution: ACM Multimedia 2026
+      year: 2026
     - title: <a href="https://aclanthology.org/2025.emnlp-main.339/">Multimodal Language Models See Better When They Look Shallower</a>
       institution: EMNLP 2025 Main (Oral)
       year: 2025
