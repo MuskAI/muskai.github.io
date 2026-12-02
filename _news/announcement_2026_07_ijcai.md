@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🏆 Our team won a Gold Award in General AIGC Audio-Video Detection at the IJCAI-ECAI 2026 Grand Challenge.
+🏆 IJCAI 2026 Grand Challenge Gold Award.
